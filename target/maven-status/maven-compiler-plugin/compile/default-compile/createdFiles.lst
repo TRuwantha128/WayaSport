@@ -1,0 +1,4 @@
+OrderServlet.class
+LoginPage.class
+com\mycompany\wayasport\JakartaRestConfiguration.class
+com\mycompany\wayasport\resources\JakartaEE8Resource.class
